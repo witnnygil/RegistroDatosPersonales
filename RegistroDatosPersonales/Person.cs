@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using static System.Runtime.InteropServices.JavaScript.JSType;
-
-namespace RegistroDatosPersonales
+﻿namespace RegistroDatosPersonales
 {
     internal class Person
     {
@@ -24,9 +19,9 @@ namespace RegistroDatosPersonales
             CivilStatus = civilStatus;
         }
 
-        public string GetData()
+        public string GetDataAsCsv()
         {
-            return Sex + "," + FirstName + "," + LastName + "," + Age + "," + IdentificationNumber + "," + CivilStatus;
+            return Sex + "," + FirstName + "," + LastName + "," + Age + "," + IdentificationNumber + "," + CivilStatus + "\n";
         }
     }
 }
